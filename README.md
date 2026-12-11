@@ -131,25 +131,6 @@ Uso la IA como parte del trabajo diario: para programar, analizar datos, documen
 | **NotebookLM** | Resumir documentos y manuales |
 | **Midjourney** | Imágenes y arte de apoyo para diseño |
 
-## 📊 Estadísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LisaRamirez&show_icons=true&hide_border=true&bg_color=0d0716&title_color=c084fc&icon_color=ec4899&text_color=ffffff" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LisaRamirez&layout=compact&hide_border=true&bg_color=0d0716&title_color=c084fc&text_color=ffffff" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LisaRamirez&hide_border=true&background=0d0716&ring=ec4899&fire=c084fc&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" alt="Racha de contribuciones" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LisaRamirez&bg_color=0d0716&color=c084fc&line=ec4899&point=ffffff&area=true&hide_border=true" alt="Actividad" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LisaRamirez&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trofeos" />
-</p>
-
 ## 🌐 Sitios en producción
 
 Sitios web que desarrollo y mantengo funcionando:
