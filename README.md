@@ -95,6 +95,7 @@ Algunos ejemplos del trabajo de este año:
 
 - **Jarvis** — mi asistente de inteligencia artificial propio, inspirado en el de Iron Man; próximamente entrenado para ventas. Corre con modelos locales en GPU, tiene memoria, responde por Telegram y ejecuta automatizaciones.
 - **Automatizaciones con n8n** — flujos que conectan aplicaciones, envían avisos y hacen solos el trabajo repetitivo.
+- **AudiHacks / Couple Garden** — bot que farmea los jardines de Audition solo, con panel web en [couplegarden.novapixelmc.com](https://couplegarden.novapixelmc.com).
 - **Bots y scripts** — despliegues automáticos, respaldos y tareas programadas que se recuperan solas de los fallos.
 - **Monitoreo 24/7** — vigilancia de todos los sitios con alertas automáticas.
 </details>
@@ -117,6 +118,7 @@ Algunos ejemplos del trabajo de este año:
 | [**inova.novapixelmc.com**](https://inova.novapixelmc.com) | INoVA Digital: firma electrónica y gestión documental. |
 | [**Proyecto EON**](https://elegant-pegasus-eea9f7.netlify.app/) | Descargas de packs de texturas y recursos para Minecraft. |
 | [**Ayudemos a Evee**](https://ayuda-evee.netlify.app/) | Campaña solidaria con rifa para la resonancia magnética de una gatita. |
+| [**couplegarden.novapixelmc.com**](https://couplegarden.novapixelmc.com) | Couple Garden: panel web del bot que farmea los jardines de Audition. |
 
 > [!TIP]
 > **🚀 Próximamente — AcuarIA 2027.** La nueva versión de AcuarIA se lanza el próximo año como plataforma propia. Hoy funciona
@@ -137,7 +139,7 @@ Algunos ejemplos del trabajo de este año:
 | **Sitio Medidor Inteligente** | Sitio corporativo en Django con portadas editables desde un panel de administración, formularios de contacto con correo y despliegue automático al subir cambios. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://medidorinteligente.cl) |
 | **NovaPixel (Minecraft)** | Red de servidores con proxy, lobby y survival, compatible con Java y Bedrock, con sitio web, API, sistema de votos, pagos en línea, plugins personalizados y pack de texturas. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Proyecto EON** | Página de descargas de packs de texturas y recursos para Minecraft, para equipos desde muy modestos hasta potentes, con banda sonora, skins y emotes del servidor FenixCraft. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://elegant-pegasus-eea9f7.netlify.app/) [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/Proyecto-EON) |
-| **AudiHacks** | Bot que automatiza el Secret Garden de Audition: cosecha, siembra, riego y abono; se recupera solo si el juego se cae. Interfaz propia, cuenta cifrada e instalación en un paso. | [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/audition) |
+| **AudiHacks** | Bot que farmea los jardines de Audition (Secret Garden y Couple Garden), con panel web en línea: cosecha, siembra, riego y abono; se recupera solo si el juego se cae. Interfaz propia, cuenta cifrada e instalación en un paso. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://couplegarden.novapixelmc.com) [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/audition) |
 | **Jarvis** | Asistente de inteligencia artificial propio, inspirado en el de Iron Man (próximamente entrenado para ventas): modelos locales en GPU (Ollama), memoria persistente, conversación por Telegram y automatizaciones con n8n. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **INoVA Digital** | Plataforma de firma electrónica y gestión documental: firma de documentos, bandeja de documentos y administración de usuarios, con marca propia. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://inova.novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Fundación VetMi** | Plataforma de bienestar animal: red social de mascotas, veterinarias y tiendas, urgencias en mapa, carnet de salud compartible, remedios solidarios y fondo solidario. Django, React y PostgreSQL. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-06b6d4?style=flat-square&logo=github&logoColor=white) |
