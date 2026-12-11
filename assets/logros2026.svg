@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350">
+  <defs>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="tar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e0b36"/><stop offset="1" stop-color="#0d0418"/></linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', 'Segoe UI Emoji', 'Apple Color Emoji', Arial, sans-serif; }
+      .tt { font-size: 16px; font-weight: 700; fill: #f5f3ff; }
+      .it { font-size: 13.5px; fill: #c4b5fd; }
+      .col { opacity: 0; animation: sube .9s ease-out forwards; }
+      .ap { opacity: 0; animation: ap .6s ease-out forwards; }
+      .linea { stroke-dasharray: 796; stroke-dashoffset: 796; animation: traza 2s ease-out .2s forwards; }
+      @keyframes sube { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes ap { to { opacity: 1; } }
+      @keyframes traza { to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <text x="42" y="24" font-size="13" fill="#67e8f9" font-weight="700" letter-spacing="3">ENE 2026</text>
+  <text x="958" y="24" font-size="13" fill="#67e8f9" font-weight="700" letter-spacing="3" text-anchor="end">DIC 2026</text>
+  <line x1="102" y1="48" x2="898" y2="48" stroke="#a855f7" stroke-opacity=".25" stroke-width="3"/>
+  <line class="linea" x1="102" y1="48" x2="898" y2="48" stroke="url(#borde)" stroke-width="3"/>
+  <circle r="5" fill="#ffffff"><animate attributeName="cx" from="102" to="898" dur="5s" repeatCount="indefinite"/><animate attributeName="cy" values="48;48" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="102" cy="48" r="7" fill="#0b0420" stroke="#22d3ee" stroke-width="2.5"><animate attributeName="fill" values="#0b0420;#22d3ee;#0b0420" dur="5s" begin="0s" repeatCount="indefinite"/></circle><circle cx="301" cy="48" r="7" fill="#0b0420" stroke="#22d3ee" stroke-width="2.5"><animate attributeName="fill" values="#0b0420;#22d3ee;#0b0420" dur="5s" begin="1s" repeatCount="indefinite"/></circle><circle cx="500" cy="48" r="7" fill="#0b0420" stroke="#22d3ee" stroke-width="2.5"><animate attributeName="fill" values="#0b0420;#22d3ee;#0b0420" dur="5s" begin="2s" repeatCount="indefinite"/></circle><circle cx="699" cy="48" r="7" fill="#0b0420" stroke="#22d3ee" stroke-width="2.5"><animate attributeName="fill" values="#0b0420;#22d3ee;#0b0420" dur="5s" begin="3s" repeatCount="indefinite"/></circle><circle cx="898" cy="48" r="7" fill="#0b0420" stroke="#22d3ee" stroke-width="2.5"><animate attributeName="fill" values="#0b0420;#22d3ee;#0b0420" dur="5s" begin="4s" repeatCount="indefinite"/></circle>
+  <g class="col" style="animation-delay:0.00s">
+    <rect x="10" y="90" width="184" height="250" rx="16" fill="url(#tar)" stroke="url(#borde)" stroke-width="1.5"/>
+    <circle cx="102" cy="150" r="34" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".6"><animate attributeName="r" values="30;36;30" dur="3s" begin="0.00s" repeatCount="indefinite"/></circle>
+    <text x="102" y="162" text-anchor="middle" font-size="32">💧</text>
+    <text x="102" y="216" text-anchor="middle" class="tt">Agua y telemetría</text>
+    <text x="102" y="258" text-anchor="middle" class="it ap" style="animation-delay:1.40s">AcuarIA con IA</text><text x="102" y="282" text-anchor="middle" class="it ap" style="animation-delay:1.55s">Gestión APR en Python</text><text x="102" y="306" text-anchor="middle" class="it ap" style="animation-delay:1.70s">Capturador de terreno</text>
+  </g>
+  <g class="col" style="animation-delay:0.25s">
+    <rect x="209" y="90" width="184" height="250" rx="16" fill="url(#tar)" stroke="url(#borde)" stroke-width="1.5"/>
+    <circle cx="301" cy="150" r="34" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".6"><animate attributeName="r" values="30;36;30" dur="3s" begin="0.25s" repeatCount="indefinite"/></circle>
+    <text x="301" y="162" text-anchor="middle" font-size="32">🏢</text>
+    <text x="301" y="216" text-anchor="middle" class="tt">Empresas</text>
+    <text x="301" y="258" text-anchor="middle" class="it ap" style="animation-delay:1.65s">INoVA Digital</text><text x="301" y="282" text-anchor="middle" class="it ap" style="animation-delay:1.80s">WAM Digital y sitios</text><text x="301" y="306" text-anchor="middle" class="it ap" style="animation-delay:1.95s">Optimización web</text>
+  </g>
+  <g class="col" style="animation-delay:0.50s">
+    <rect x="408" y="90" width="184" height="250" rx="16" fill="url(#tar)" stroke="url(#borde)" stroke-width="1.5"/>
+    <circle cx="500" cy="150" r="34" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".6"><animate attributeName="r" values="30;36;30" dur="3s" begin="0.50s" repeatCount="indefinite"/></circle>
+    <text x="500" y="162" text-anchor="middle" font-size="32">🐾</text>
+    <text x="500" y="216" text-anchor="middle" class="tt">Bienestar animal</text>
+    <text x="500" y="258" text-anchor="middle" class="it ap" style="animation-delay:1.90s">Fundación VetMi</text><text x="500" y="282" text-anchor="middle" class="it ap" style="animation-delay:2.05s">Ayudemos a Evee</text><text x="500" y="306" text-anchor="middle" class="it ap" style="animation-delay:2.20s">Urgencias y carnet</text>
+  </g>
+  <g class="col" style="animation-delay:0.75s">
+    <rect x="607" y="90" width="184" height="250" rx="16" fill="url(#tar)" stroke="url(#borde)" stroke-width="1.5"/>
+    <circle cx="699" cy="150" r="34" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".6"><animate attributeName="r" values="30;36;30" dur="3s" begin="0.75s" repeatCount="indefinite"/></circle>
+    <text x="699" y="162" text-anchor="middle" font-size="32">🎮</text>
+    <text x="699" y="216" text-anchor="middle" class="tt">Minecraft</text>
+    <text x="699" y="258" text-anchor="middle" class="it ap" style="animation-delay:2.15s">Plugins y mods propios</text><text x="699" y="282" text-anchor="middle" class="it ap" style="animation-delay:2.30s">Red NovaPixel 24/7</text><text x="699" y="306" text-anchor="middle" class="it ap" style="animation-delay:2.45s">Packs Java y Bedrock</text>
+  </g>
+  <g class="col" style="animation-delay:1.00s">
+    <rect x="806" y="90" width="184" height="250" rx="16" fill="url(#tar)" stroke="url(#borde)" stroke-width="1.5"/>
+    <circle cx="898" cy="150" r="34" fill="#22d3ee" fill-opacity=".08" stroke="#22d3ee" stroke-opacity=".6"><animate attributeName="r" values="30;36;30" dur="3s" begin="1.00s" repeatCount="indefinite"/></circle>
+    <text x="898" y="162" text-anchor="middle" font-size="32">🤖</text>
+    <text x="898" y="216" text-anchor="middle" class="tt">IA y automatización</text>
+    <text x="898" y="258" text-anchor="middle" class="it ap" style="animation-delay:2.40s">Jarvis</text><text x="898" y="282" text-anchor="middle" class="it ap" style="animation-delay:2.55s">Flujos n8n</text><text x="898" y="306" text-anchor="middle" class="it ap" style="animation-delay:2.70s">Monitoreo 24/7</text>
+  </g>
+</svg>

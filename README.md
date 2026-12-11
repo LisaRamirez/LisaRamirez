@@ -41,6 +41,14 @@ para crecer**. Construyo sistemas nuevos, pero también **mejoro, optimizo y ren
 
 ## ⚡ Lo que hice en 2026
 
+<p align="center">
+  <img src="assets/logros2026.svg" width="100%" alt="2026: agua y telemetría, empresas, bienestar animal, Minecraft, IA y automatización" />
+</p>
+
+<p align="center">
+  <img src="assets/jarvis.svg" width="100%" alt="Jarvis: mi asistente de IA inspirado en el de Iron Man. Próximamente entrenado para ventas" />
+</p>
+
 Algunos ejemplos del trabajo de este año:
 
 <details open>
@@ -65,20 +73,27 @@ Algunos ejemplos del trabajo de este año:
 </details>
 
 <details open>
+<summary><b>🐾 Bienestar animal</b></summary>
+<br>
+
+- **Fundación VetMi** — plataforma de bienestar animal: red social de mascotas, veterinarias y tiendas, urgencias en mapa según ubicación, carnet de salud, remedios solidarios y fondo solidario.
+- **Ayudemos a Evee** — sitio solidario con rifa y avance de lo recaudado.
+</details>
+
+<details open>
 <summary><b>🎮 Minecraft: plugins, mods y servidores</b></summary>
 <br>
 
 - **Creadora de plugins y mods** — sistemas de rol, familias y bodas, orbes elementales, casino, emotes, ítems y armaduras personalizadas.
 - **Mantención de servidores** — red NovaPixel (proxy, lobby y survival) para Java y Bedrock: actualizaciones, rendimiento, respaldos, packs de texturas y avisos de reinicio automáticos.
 - **Proyecto EON** — página de descargas de packs para todo tipo de equipos.
-- **Ayudemos a Evee** — sitio solidario con rifa y avance de lo recaudado.
 </details>
 
 <details open>
 <summary><b>🤖 IA y automatización</b></summary>
 <br>
 
-- **Jarvis** — mi asistente de inteligencia artificial propio: corre con modelos locales en GPU, tiene memoria, responde por Telegram y ejecuta automatizaciones.
+- **Jarvis** — mi asistente de inteligencia artificial propio, inspirado en el de Iron Man; próximamente entrenado para ventas. Corre con modelos locales en GPU, tiene memoria, responde por Telegram y ejecuta automatizaciones.
 - **Automatizaciones con n8n** — flujos que conectan aplicaciones, envían avisos y hacen solos el trabajo repetitivo.
 - **Bots y scripts** — despliegues automáticos, respaldos y tareas programadas que se recuperan solas de los fallos.
 - **Monitoreo 24/7** — vigilancia de todos los sitios con alertas automáticas.
@@ -123,8 +138,9 @@ Algunos ejemplos del trabajo de este año:
 | **NovaPixel (Minecraft)** | Red de servidores con proxy, lobby y survival, compatible con Java y Bedrock, con sitio web, API, sistema de votos, pagos en línea, plugins personalizados y pack de texturas. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Proyecto EON** | Página de descargas de packs de texturas y recursos para Minecraft, para equipos desde muy modestos hasta potentes, con banda sonora, skins y emotes del servidor FenixCraft. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://elegant-pegasus-eea9f7.netlify.app/) [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/Proyecto-EON) |
 | **AudiHacks** | Bot que automatiza el Secret Garden de Audition: cosecha, siembra, riego y abono; se recupera solo si el juego se cae. Interfaz propia, cuenta cifrada e instalación en un paso. | [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/audition) |
-| **Jarvis** | Asistente de inteligencia artificial propio: modelos locales en GPU (Ollama), memoria persistente, conversación por Telegram y automatizaciones con n8n. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
+| **Jarvis** | Asistente de inteligencia artificial propio, inspirado en el de Iron Man (próximamente entrenado para ventas): modelos locales en GPU (Ollama), memoria persistente, conversación por Telegram y automatizaciones con n8n. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **INoVA Digital** | Plataforma de firma electrónica y gestión documental: firma de documentos, bandeja de documentos y administración de usuarios, con marca propia. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://inova.novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
+| **Fundación VetMi** | Plataforma de bienestar animal: red social de mascotas, veterinarias y tiendas, urgencias en mapa, carnet de salud compartible, remedios solidarios y fondo solidario. Django, React y PostgreSQL. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-06b6d4?style=flat-square&logo=github&logoColor=white) |
 | **MorePoints** | App móvil de rutas con varias paradas para repartidores y equipos en terreno: optimiza el recorrido con Google Maps, tiene planes Free y Premium, y un panel web de flota con seguimiento GPS en vivo e historial de viajes. Flutter, FastAPI y React. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Mapu Dulce Artesanía** | Tienda en línea de dulces artesanales con catálogo, carrito de compras, registro de usuarios y blog, más una aplicación de escritorio para administrar el negocio. Django y C# (WinForms). | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Ayudemos a Evee** | Sitio de una campaña solidaria para la resonancia magnética de una gatita: su historia, barra de avance de lo recaudado, rifa con premios y números vendidos, y contacto por WhatsApp e Instagram. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://ayuda-evee.netlify.app/) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
