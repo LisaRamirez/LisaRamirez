@@ -12,10 +12,10 @@
       <stop offset="50%" stop-color="#c084fc">
         <animate attributeName="offset" values="0.2;0.8;0.2" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#f0abfc"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
     </linearGradient>
     <radialGradient id="orbe1"><stop offset="0%" stop-color="#a855f7" stop-opacity=".75"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
-    <radialGradient id="orbe2"><stop offset="0%" stop-color="#ec4899" stop-opacity=".55"/><stop offset="100%" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbe2"><stop offset="0%" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
     <radialGradient id="orbe3"><stop offset="0%" stop-color="#6366f1" stop-opacity=".55"/><stop offset="100%" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
     <pattern id="grilla" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#c084fc" stroke-opacity=".07" stroke-width="1"/>
@@ -25,7 +25,7 @@
       .t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
       .nombre { font-size: 64px; font-weight: 800; letter-spacing: 1px; opacity: 0; animation: sube 1.2s ease-out .2s forwards; }
       .cargo { font-size: 24px; font-weight: 600; fill: #f5d0fe; letter-spacing: 3px; opacity: 0; animation: sube 1.2s ease-out .7s forwards; }
-      .mencion { font-size: 20px; font-style: italic; fill: #f0abfc; opacity: 0; animation: sube 1.2s ease-out .95s forwards; }
+      .mencion { font-size: 20px; font-style: italic; fill: #67e8f9; opacity: 0; animation: sube 1.2s ease-out .95s forwards; }
       .lema { font-size: 19px; fill: #d8b4fe; opacity: 0; animation: sube 1.2s ease-out 1.2s forwards; }
       .codigo { font-family: Consolas, 'Courier New', monospace; font-size: 15px; fill: #c084fc; opacity: .35; }
       .f1 { animation: flota 7s ease-in-out infinite; }
