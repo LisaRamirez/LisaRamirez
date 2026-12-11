@@ -1,57 +1,146 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,24&height=200&section=header&text=Lisa%20Ramirez&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrolladora%20de%20software%20%C2%B7%20Ingenier%C3%ADa&descAlignY=58&descSize=18" alt="Banner" />
+  <img src="assets/banner.svg" width="100%" alt="Lisa Ramírez · Ingeniera en Programación Computacional" />
 </p>
 
-<!-- Texto animado -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C084FC&center=true&vCenter=true&width=640&lines=Administraci%C3%B3n+centralizada+y+telemetr%C3%ADa;Python+%C2%B7+Java+%C2%B7+JavaScript;Servidores+de+Minecraft+y+tiendas+en+l%C3%ADnea;Automatizaci%C3%B3n+que+se+recupera+sola" alt="Escribiendo..." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=C084FC&center=true&vCenter=true&width=760&height=50&lines=Soluciones+de+software+para+tu+empresa;De+la+pyme+a+la+gran+escala;Plataformas+%C2%B7+Telemetr%C3%ADa+%C2%B7+Inteligencia+artificial;Si+se+repite%2C+se+automatiza;Python+%C2%B7+Django+%C2%B7+Java+%C2%B7+JavaScript" alt="Escribiendo..." />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lisa-freelancer/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-7c3aed?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Disponible-freelance-ec4899?style=for-the-badge" alt="Freelance">
+  <img src="https://img.shields.io/badge/Disponible-proyectos%20y%20freelance-a855f7?style=for-the-badge" alt="Disponible">
+  <img src="https://img.shields.io/badge/Chile-remoto-ec4899?style=for-the-badge" alt="Chile, remoto">
 </p>
 
----
+<p align="center">
+  <img src="assets/terminal.svg" width="92%" alt="lisa@desarrollo: whoami" />
+</p>
 
-## 👩‍💻 Qué hago
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
 
-Construyo software que se usa todos los días y que tiene que seguir funcionando solo:
+## 💜 Quién soy
 
-- **Administración centralizada** — plataformas web que reúnen en un solo lugar la gestión de clientes, cobros, lecturas y reportes.
-- **Telemetría y medición inteligente** — lectura de medidores, captura de datos desde equipos portátiles por puerto serie y paneles de seguimiento.
-- **Servidores de Minecraft** — administración de una red completa (proxy, lobby y survival), compatible con Java y Bedrock, con plugins y automatización de avisos y reinicios.
-- **Tiendas y carritos de compra** — catálogos, carrito, pagos en línea y APIs conectadas a la tienda del servidor.
-- **Automatización** — programas que reemplazan tareas repetitivas y se recuperan solos de los fallos.
+Soy **Ingeniera en Programación Computacional, mención en Desarrollo de Sistemas**, y diseño soluciones de software para **empresas de todo tipo y tamaño**:
+desde la pyme que necesita su primera tienda en línea hasta organizaciones que administran miles de clientes, equipos en
+terreno y datos en tiempo real. Escucho el problema, propongo la solución y la dejo **funcionando, documentada y lista
+para crecer**. Construyo sistemas nuevos, pero también **mejoro, optimizo y renuevo** los que ya existen.
+
+<p align="center">
+  <img src="assets/escala.svg" width="100%" alt="Soluciones para pymes, organizaciones medianas y grandes empresas" />
+</p>
+
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
+
+## 🧩 Servicios
+
+<p align="center">
+  <img src="assets/servicios.svg" width="100%" alt="Sistemas a medida, mejora y renovación, optimización web, automatizaciones, inteligencia artificial, telemetría, plugins y mods de Minecraft, servidores 24/7, hosting y despliegue" />
+</p>
+
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
+
+## ⚡ Lo que hice en 2026
+
+Algunos ejemplos del trabajo de este año:
+
+<details open>
+<summary><b>💧 Agua potable rural y telemetría</b></summary>
+<br>
+
+- **AcuarIA** — telemetría, analítica y consultas con IA para comités de agua; modo oscuro y paneles que cargan por partes para sentirse rápidos.
+- **Gestión APR en Python** — reconstruí un sistema completo de gestión (socios, lecturas, boletas, cobranza y reportes) migrándolo a Django.
+- **Capturador de terreno** — lectura y carga de equipos portátiles por puerto serie directamente desde el navegador, con exportación a Excel.
+</details>
+
+<details open>
+<summary><b>🏢 Empresas y comercio</b></summary>
+<br>
+
+- **INoVA Digital** — plataforma de firma electrónica y gestión documental.
+- **WAM Digital** — panel de administración con identidad de marca, inicio de sesión con Google y sitio en varios idiomas.
+- **Casas de Colchagua** y **Medidor Inteligente** — sitios corporativos con contenido editable y publicación automática al subir cambios.
+- **Optimización y renovación web** — mejoras de velocidad, caché, diseño adaptable a celular y modo oscuro en sitios que ya estaban en producción.
+- **Catálogo de repuestos** — base de datos que cruza el inventario de 8 tiendas, con fotos y planillas listas para vender.
+- **MorePoints** — app móvil de rutas con varias paradas y panel de flota con GPS en vivo.
+</details>
+
+<details open>
+<summary><b>🎮 Minecraft: plugins, mods y servidores</b></summary>
+<br>
+
+- **Creadora de plugins y mods** — sistemas de rol, familias y bodas, orbes elementales, casino, emotes, ítems y armaduras personalizadas.
+- **Mantención de servidores** — red NovaPixel (proxy, lobby y survival) para Java y Bedrock: actualizaciones, rendimiento, respaldos, packs de texturas y avisos de reinicio automáticos.
+- **Proyecto EON** — página de descargas de packs para todo tipo de equipos.
+- **Ayudemos a Evee** — sitio solidario con rifa y avance de lo recaudado.
+</details>
+
+<details open>
+<summary><b>🤖 IA y automatización</b></summary>
+<br>
+
+- **Jarvis** — mi asistente de inteligencia artificial propio: corre con modelos locales en GPU, tiene memoria, responde por Telegram y ejecuta automatizaciones.
+- **Automatizaciones con n8n** — flujos que conectan aplicaciones, envían avisos y hacen solos el trabajo repetitivo.
+- **Bots y scripts** — despliegues automáticos, respaldos y tareas programadas que se recuperan solas de los fallos.
+- **Monitoreo 24/7** — vigilancia de todos los sitios con alertas automáticas.
+</details>
+
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
+
+## 🌐 Sitios en producción
+
+| Sitio | Qué es |
+| --- | --- |
+| [**medidorinteligente.cl**](https://medidorinteligente.cl) | Sitio de medición inteligente y telemetría, hecho con Django. |
+| [**luxurycolchagua.com**](https://www.luxurycolchagua.com) | Experiencias de lujo en el Valle de Colchagua: itinerarios, alojamientos, transporte y conserjería. |
+| [**puntoblue.cl**](https://puntoblue.cl) | Portal de pago en línea de cuentas de agua potable con WebPay. |
+| [**mimura.cl**](https://mimura.cl) | Plataforma que conecta personas con comercios y servicios locales: mapa, venta en línea, reservas y pagos. |
+| [**casasdecolchagua.cl**](https://casasdecolchagua.cl) | Sitio web inmobiliario del valle de Colchagua. |
+| [**wamdigital.cl**](https://wamdigital.cl) | Sitio web de WAM Digital. |
+| [**novapixelmc.com**](https://novapixelmc.com) | Servidor de Minecraft NovaPixel: web, API y tienda. |
+| [**acuaria.medidorinteligente.cl**](https://acuaria.medidorinteligente.cl) | AcuarIA: telemetría, gestión y análisis con IA para comités de agua potable rural. Hoy funciona como extensión de Medidor Inteligente. |
+| [**gestionapr.cl**](https://gestionapr.cl) | Gestión APR: socios, lecturas, boletas y cobranza de comités de agua. |
+| [**inova.novapixelmc.com**](https://inova.novapixelmc.com) | INoVA Digital: firma electrónica y gestión documental. |
+| [**Proyecto EON**](https://elegant-pegasus-eea9f7.netlify.app/) | Descargas de packs de texturas y recursos para Minecraft. |
+| [**Ayudemos a Evee**](https://ayuda-evee.netlify.app/) | Campaña solidaria con rifa para la resonancia magnética de una gatita. |
+
+> [!TIP]
+> **🚀 Próximamente — AcuarIA 2027.** La nueva versión de AcuarIA se lanza el próximo año como plataforma propia. Hoy funciona
+> como extensión de **Medidor Inteligente** en [acuaria.medidorinteligente.cl](https://acuaria.medidorinteligente.cl).
+
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué hace | Enlace |
+| --- | --- | --- |
+| **AcuarIA** | Plataforma de telemetría y análisis con IA para sistemas de agua potable rural: lecturas de medidores, consultas asistidas por inteligencia artificial, informes y panel de seguimiento. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://acuaria.medidorinteligente.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Gestión APR** | Sistema de administración centralizada: clientes, lecturas, boletas y cobranza, con emisión de documentos tributarios electrónicos. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://gestionapr.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Punto Blue** | Portal de pago en línea de cuentas de agua potable: el socio busca su deuda con su RUN, elige qué pagar y paga con WebPay. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://puntoblue.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Mimura** | Plataforma para descubrir, comprar y reservar en comercios y servicios locales: los negocios aparecen en el mapa, venden en línea, gestionan reservas y pagos, y ven sus estadísticas, con planes mensuales. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://mimura.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Capturador y handheld** | Lectura y carga de datos desde equipos portátiles de terreno por puerto serie (Web Serial), con exportación a Excel y borrado y listado de memoria del equipo. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Software APR** | Sistema de gestión para comités de agua potable rural (APR): socios, lecturas, cobros y reportes. Estoy llevando su diseño a una versión nueva en Python, integrada con la plataforma de gestión. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Sitio Medidor Inteligente** | Sitio corporativo en Django con portadas editables desde un panel de administración, formularios de contacto con correo y despliegue automático al subir cambios. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://medidorinteligente.cl) |
+| **NovaPixel (Minecraft)** | Red de servidores con proxy, lobby y survival, compatible con Java y Bedrock, con sitio web, API, sistema de votos, pagos en línea, plugins personalizados y pack de texturas. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Proyecto EON** | Página de descargas de packs de texturas y recursos para Minecraft, para equipos desde muy modestos hasta potentes, con banda sonora, skins y emotes del servidor FenixCraft. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://elegant-pegasus-eea9f7.netlify.app/) [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/Proyecto-EON) |
+| **AudiHacks** | Bot que automatiza el Secret Garden de Audition: cosecha, siembra, riego y abono; se recupera solo si el juego se cae. Interfaz propia, cuenta cifrada e instalación en un paso. | [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/audition) |
+| **Jarvis** | Asistente de inteligencia artificial propio: modelos locales en GPU (Ollama), memoria persistente, conversación por Telegram y automatizaciones con n8n. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **INoVA Digital** | Plataforma de firma electrónica y gestión documental: firma de documentos, bandeja de documentos y administración de usuarios, con marca propia. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://inova.novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **MorePoints** | App móvil de rutas con varias paradas para repartidores y equipos en terreno: optimiza el recorrido con Google Maps, tiene planes Free y Premium, y un panel web de flota con seguimiento GPS en vivo e historial de viajes. Flutter, FastAPI y React. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Mapu Dulce Artesanía** | Tienda en línea de dulces artesanales con catálogo, carrito de compras, registro de usuarios y blog, más una aplicación de escritorio para administrar el negocio. Django y C# (WinForms). | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+| **Ayudemos a Evee** | Sitio de una campaña solidaria para la resonancia magnética de una gatita: su historia, barra de avance de lo recaudado, rifa con premios y números vendidos, y contacto por WhatsApp e Instagram. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://ayuda-evee.netlify.app/) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
+
+> Gran parte de mi trabajo es de clientes y vive en repositorios privados; aquí se ve solo una parte.
+
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
 
 ## 🛠️ Tecnologías
 
-**Lenguajes**
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,php,dotnet,cs,cpp,c,dart,kotlin,html,css,sass,bash,powershell,mysql&theme=dark&perline=12" alt="Lenguajes" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,php,cs,cpp,dart,kotlin,html,css,bash,powershell&theme=dark&perline=13" alt="Lenguajes" /><br><br>
+  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,laravel,nodejs,react,vue,tailwind,bootstrap,flutter,vite&theme=dark&perline=13" alt="Frameworks" /><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,firebase,supabase&theme=dark&perline=13" alt="Bases de datos" /><br><br>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,nginx,docker,aws,cloudflare,vercel,netlify,githubactions,git,github,vscode,figma,ps,ai&theme=dark&perline=15" alt="Servidores y herramientas" />
 </p>
-
-**Frontend y web**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap,jquery,wordpress,vite,npm&theme=dark&perline=12" alt="Frontend y web" />
-</p>
-
-**Backend, APIs y frameworks**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,laravel,nodejs,express,spring,flutter,maven,gradle&theme=dark&perline=12" alt="Backend, APIs y frameworks" />
-</p>
-
-**Servidores y despliegue**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,nginx,docker,vercel,netlify,cloudflare,aws,githubactions&theme=dark&perline=12" alt="Servidores y despliegue" />
-</p>
-
-**Hosting y despliegue**
 
 <p align="center">
   <img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel">
@@ -65,40 +154,7 @@ Construyo software que se usa todos los días y que tiene que seguir funcionando
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
 </p>
 
-**Bases de datos y datos**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,firebase,supabase,grafana&theme=dark&perline=12" alt="Bases de datos y datos" />
-</p>
-
-**Automatización y electrónica**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=discord,selenium,arduino,raspberrypi,notion&theme=dark&perline=12" alt="Automatización y electrónica" />
-</p>
-
-**Herramientas**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,androidstudio,idea,pycharm,postman,figma,ai,ps&theme=dark&perline=12" alt="Herramientas" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
-</p>
-
-| Área | Herramientas |
-| --- | --- |
-| Lenguajes | Python · Java · JavaScript · TypeScript · PHP · .NET · C# · C++ · C · Dart · Kotlin · HTML/CSS · Bash · PowerShell |
-| Web y APIs | Django · Flask · Node.js · APIs REST · webhooks · JSON · paneles de administración |
-| Servidores y hosting | Linux · Ubuntu · AWS · cPanel · Tatohosting · HostingPlus · V2Networks · Nginx / Apache · cPanel · Docker · Minecraft (Java y Bedrock) · Vercel · Netlify · Cloudflare |
-| Datos | MySQL · PostgreSQL · SQLite · lectura de equipos por puerto serie · reportes en Excel |
-| Diseño y gestión | Adobe Photoshop · Adobe Illustrator · Figma · Canva · Trello · Visual Studio Code |
-| Automatización | Python (Pillow, NumPy, ctypes) · tareas programadas de Windows · GitHub Actions · n8n · **bots de Discord** · scripts en Bash y PowerShell |
-
-## 🤖 Inteligencia artificial y herramientas
-
-Uso la IA como parte del trabajo diario: para programar, analizar datos, documentar y diseñar.
+## 🤖 IA en mi día a día
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
@@ -116,80 +172,20 @@ Uso la IA como parte del trabajo diario: para programar, analizar datos, documen
   <img src="https://img.shields.io/badge/Midjourney-000000?style=for-the-badge" alt="Midjourney">
 </p>
 
-| Herramienta | Para qué la uso |
-| --- | --- |
-| **Claude** | Programación, revisión de código y automatización |
-| **ChatGPT** | Consultas, redacción y apoyo técnico |
-| **Gemini** | Investigación y análisis |
-| **Grok** | Consultas rápidas y búsqueda de información actual |
-| **Canva** | Diseño: portadas, presentaciones y piezas gráficas |
-| **GitHub Copilot / Codex** | Asistentes de código dentro del editor y la terminal |
-| **Perplexity** | Búsqueda con fuentes citadas |
-| **DeepSeek** | Modelos de razonamiento y pruebas de código |
-| **Cursor** | Editor de código con IA |
-| **Hugging Face** | Modelos abiertos y pruebas de IA |
-| **NotebookLM** | Resumir documentos y manuales |
-| **Midjourney** | Imágenes y arte de apoyo para diseño |
-
-## 🌐 Sitios en producción
-
-Sitios web que desarrollo y mantengo funcionando:
-
-| Sitio | Qué es |
-| --- | --- |
-| [**medidorinteligente.cl**](https://medidorinteligente.cl) | Sitio de medición inteligente y telemetría, hecho con Django. |
-| [**luxurycolchagua.com**](https://www.luxurycolchagua.com) | Experiencias de lujo en el Valle de Colchagua: itinerarios, alojamientos, transporte y conserjería. |
-| [**puntoblue.cl**](https://puntoblue.cl) | Portal de pago en línea de cuentas de agua potable con WebPay. |
-| [**mimura.cl**](https://mimura.cl) | Plataforma que conecta personas con comercios y servicios locales: mapa, venta en línea, reservas y pagos. |
-| [**casasdecolchagua.cl**](https://casasdecolchagua.cl) | Sitio web inmobiliario del valle de Colchagua. |
-| [**wamdigital.cl**](https://wamdigital.cl) | Sitio web de WAM Digital. |
-| [**novapixelmc.com**](https://novapixelmc.com) | Servidor de Minecraft NovaPixel: web, API y tienda. |
-| [**acuaria.medidorinteligente.cl**](https://acuaria.medidorinteligente.cl) | AcuarIA: telemetría, gestión y análisis con IA para comités de agua potable rural. |
-| [**gestionapr.cl**](https://gestionapr.cl) | Gestión APR: socios, lecturas, boletas y cobranza de comités de agua. |
-| [**inova.novapixelmc.com**](https://inova.novapixelmc.com) | INoVA Digital: firma electrónica y gestión documental. |
-| [**Proyecto EON**](https://elegant-pegasus-eea9f7.netlify.app/) | Descargas de packs de texturas y recursos para Minecraft. |
-| [**Ayudemos a Evee**](https://ayuda-evee.netlify.app/) | Campaña solidaria con rifa para la resonancia magnética de una gatita. |
-
-## 🚀 Proyectos destacados
-
-| Proyecto | Qué hace | Enlace |
-| --- | --- | --- |
-| **AcuarIA** | Plataforma de telemetría y análisis con IA para sistemas de agua potable rural: lecturas de medidores, consultas asistidas por inteligencia artificial, informes y panel de seguimiento. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://acuaria.medidorinteligente.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Gestión APR** | Sistema de administración centralizada: clientes, lecturas, boletas y cobranza, con emisión de documentos tributarios electrónicos. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://gestionapr.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Punto Blue** | Portal de pago en línea de cuentas de agua potable: el socio busca su deuda con su RUN, elige qué pagar y paga con WebPay. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://puntoblue.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Mimura** | Plataforma para descubrir, comprar y reservar en comercios y servicios locales: los negocios aparecen en el mapa, venden en línea, gestionan reservas y pagos, y ven sus estadísticas, con planes mensuales. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://mimura.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Capturador y handheld** | Lectura y carga de datos desde equipos portátiles de terreno por puerto serie (Web Serial), con exportación a Excel y borrado y listado de memoria del equipo. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Software APR** | Sistema de gestión para comités de agua potable rural (APR): socios, lecturas, cobros y reportes. Estoy llevando su diseño a una versión nueva en Python, integrada con la plataforma de gestión. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Sitio Medidor Inteligente** | Sitio corporativo en Django con portadas editables desde un panel de administración, formularios de contacto con correo y despliegue automático al subir cambios. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://medidorinteligente.cl) |
-| **NovaPixel (Minecraft)** | Red de servidores con proxy, lobby y survival, compatible con Java y Bedrock, con sitio web, API, sistema de votos, pagos en línea, plugins personalizados y pack de texturas. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Proyecto EON** | Página de descargas de packs de texturas y recursos para Minecraft, para equipos desde muy modestos hasta potentes, con banda sonora, skins y emotes del servidor FenixCraft. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://elegant-pegasus-eea9f7.netlify.app/) [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/Proyecto-EON) |
-| **AudiHacks** | Bot que automatiza el Secret Garden de Audition: cosecha, siembra, riego y abono; se recupera solo si el juego se cae. Interfaz propia, cuenta cifrada e instalación en un paso. | [![Repositorio](https://img.shields.io/badge/Ver-repositorio-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/LisaRamirez/audition) |
-| **INoVA Digital** | Plataforma de firma electrónica y gestión documental: firma de documentos, bandeja de documentos y administración de usuarios, con marca propia. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://inova.novapixelmc.com) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **MorePoints** | App móvil de rutas con varias paradas para repartidores y equipos en terreno: optimiza el recorrido con Google Maps, tiene planes Free y Premium, y un panel web de flota con seguimiento GPS en vivo e historial de viajes. Flutter, FastAPI y React. | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Mapu Dulce Artesanía** | Tienda en línea de dulces artesanales con catálogo, carrito de compras, registro de usuarios y blog, más una aplicación de escritorio para administrar el negocio. Django y C# (WinForms). | ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-| **Ayudemos a Evee** | Sitio de una campaña solidaria para la resonancia magnética de una gatita: su historia, barra de avance de lo recaudado, rifa con premios y números vendidos, y contacto por WhatsApp e Instagram. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://ayuda-evee.netlify.app/) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-ec4899?style=flat-square&logo=github&logoColor=white) |
-
-> Gran parte de mi trabajo es de clientes y está en repositorios privados, por eso aquí solo se ve una parte.
-
-## 🎯 Hacia dónde voy
-
-Quiero consolidarme como **desarrolladora de ingeniería de software**, especializada en:
-
-- **Plataformas de administración centralizada** que reúnan en un solo sistema la gestión, la telemetría y los reportes.
-- **Telemetría y monitoreo en tiempo real** de equipos de medición, con paneles claros para quien toma decisiones.
-- **Migrar y modernizar sistemas** existentes a Python, con código mantenible, documentado y fácil de desplegar.
-- **Integrar inteligencia artificial** en las herramientas de trabajo: análisis de consultas, detección de anomalías y apoyo en la gestión.
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
 
 ## ✨ Cómo trabajo
 
-Me gusta dejar las cosas **documentadas, probadas y fáciles de instalar**: un README claro, instalación en un paso y un plan para cuando algo falla.
-
----
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/lisa-freelancer/"><img src="https://img.shields.io/badge/Hablemos-por%20LinkedIn-7c3aed?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="Hablemos por LinkedIn"></a>
+  <img src="https://img.shields.io/badge/1-Escucho%20el%20problema-7c3aed?style=for-the-badge" alt="1">
+  <img src="https://img.shields.io/badge/2-Dise%C3%B1o%20la%20soluci%C3%B3n-9333ea?style=for-the-badge" alt="2">
+  <img src="https://img.shields.io/badge/3-Construyo%20y%20pruebo-a855f7?style=for-the-badge" alt="3">
+  <img src="https://img.shields.io/badge/4-Publico-c026d3?style=for-the-badge" alt="4">
+  <img src="https://img.shields.io/badge/5-Acompa%C3%B1o%20y%20mejoro-ec4899?style=for-the-badge" alt="5">
 </p>
 
+Código **documentado, probado y fácil de instalar**, con un plan claro para cuando algo falla.
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,24&height=90&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:a855f7,100:ec4899&height=120&section=footer&text=Hablemos%20de%20tu%20proyecto&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" alt="Hablemos de tu proyecto" />
 </p>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
+  <defs>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+    <linearGradient id="tarjeta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e0b36"/><stop offset="1" stop-color="#110520"/></linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .tit { font-size: 18px; font-weight: 700; fill: #f5d0fe; }
+      .des { font-size: 13.5px; fill: #d8b4fe; }
+      .ico { font-family: Consolas, 'Courier New', monospace; font-size: 18px; font-weight: 700; fill: #f0abfc; }
+      .card { opacity: 0; animation: entra .8s ease-out forwards, flota 7s ease-in-out infinite; }
+      .brillo { stroke-opacity: .35; animation: brilla 5.4s ease-in-out infinite; }
+      .giro { transform-box: fill-box; transform-origin: center; animation: gira 9s linear infinite; }
+      .barra { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: llena 1.6s ease-out forwards; }
+      @keyframes entra { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes flota { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      @keyframes brilla { 0%,70%,100% { stroke-opacity: .35; } 15% { stroke-opacity: 1; } }
+      @keyframes gira { to { transform: rotate(360deg); } }
+      @keyframes llena { to { transform: scaleX(1); } }
+    </style>
+  </defs>
+  <g class="card" style="animation-delay:0.00s, 1.00s">
+    <rect x="10" y="10" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="10" y="10" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:0.0s"/>
+    <circle cx="62" cy="66" r="30" fill="#2a0f4a"/>
+    <circle cx="62" cy="66" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="62" y="73" class="ico" text-anchor="middle">&lt;/&gt;</text>
+    <text x="110" y="62" class="tit">Sistemas a medida</text>
+    <text x="110" y="86" class="des">Plataformas web y de gestión</text>
+    <rect x="34" y="128" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="34" y="128" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:0.40s"/>
+  </g>
+  <g class="card" style="animation-delay:0.15s, 1.15s">
+    <rect x="340" y="10" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="340" y="10" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:0.6s"/>
+    <circle cx="392" cy="66" r="30" fill="#2a0f4a"/>
+    <circle cx="392" cy="66" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="392" y="73" class="ico" text-anchor="middle">↻</text>
+    <text x="440" y="62" class="tit">Mejora y renovación</text>
+    <text x="440" y="86" class="des">Modernizo y migro sistemas</text>
+    <rect x="364" y="128" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="364" y="128" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:0.55s"/>
+  </g>
+  <g class="card" style="animation-delay:0.30s, 1.30s">
+    <rect x="670" y="10" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="670" y="10" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:1.2s"/>
+    <circle cx="722" cy="66" r="30" fill="#2a0f4a"/>
+    <circle cx="722" cy="66" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="722" y="73" class="ico" text-anchor="middle">SEO</text>
+    <text x="770" y="62" class="tit">Optimización web</text>
+    <text x="770" y="86" class="des">Velocidad, diseño y SEO</text>
+    <rect x="694" y="128" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="694" y="128" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:0.70s"/>
+  </g>
+  <g class="card" style="animation-delay:0.45s, 1.45s">
+    <rect x="10" y="186" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="10" y="186" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:1.8s"/>
+    <circle cx="62" cy="242" r="30" fill="#2a0f4a"/>
+    <circle cx="62" cy="242" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="62" y="249" class="ico" text-anchor="middle">n8n</text>
+    <text x="110" y="238" class="tit">Automatizaciones</text>
+    <text x="110" y="262" class="des">Flujos, bots y tareas solas</text>
+    <rect x="34" y="304" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="34" y="304" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:0.85s"/>
+  </g>
+  <g class="card" style="animation-delay:0.60s, 1.60s">
+    <rect x="340" y="186" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="340" y="186" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:2.4s"/>
+    <circle cx="392" cy="242" r="30" fill="#2a0f4a"/>
+    <circle cx="392" cy="242" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="392" y="249" class="ico" text-anchor="middle">IA</text>
+    <text x="440" y="238" class="tit">Inteligencia artificial</text>
+    <text x="440" y="262" class="des">Asistentes como Jarvis</text>
+    <rect x="364" y="304" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="364" y="304" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:1.00s"/>
+  </g>
+  <g class="card" style="animation-delay:0.75s, 1.75s">
+    <rect x="670" y="186" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="670" y="186" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:3.0s"/>
+    <circle cx="722" cy="242" r="30" fill="#2a0f4a"/>
+    <circle cx="722" cy="242" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="722" y="249" class="ico" text-anchor="middle">IoT</text>
+    <text x="770" y="238" class="tit">Telemetría y datos</text>
+    <text x="770" y="262" class="des">Equipos, paneles y reportes</text>
+    <rect x="694" y="304" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="694" y="304" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:1.15s"/>
+  </g>
+  <g class="card" style="animation-delay:0.90s, 1.90s">
+    <rect x="10" y="362" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="10" y="362" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:3.6s"/>
+    <circle cx="62" cy="418" r="30" fill="#2a0f4a"/>
+    <circle cx="62" cy="418" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="62" y="425" class="ico" text-anchor="middle">MC</text>
+    <text x="110" y="414" class="tit">Plugins y mods</text>
+    <text x="110" y="438" class="des">Minecraft Java y Bedrock</text>
+    <rect x="34" y="480" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="34" y="480" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:1.30s"/>
+  </g>
+  <g class="card" style="animation-delay:1.05s, 2.05s">
+    <rect x="340" y="362" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="340" y="362" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:4.2s"/>
+    <circle cx="392" cy="418" r="30" fill="#2a0f4a"/>
+    <circle cx="392" cy="418" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="392" y="425" class="ico" text-anchor="middle">24h</text>
+    <text x="440" y="414" class="tit">Servidores 24/7</text>
+    <text x="440" y="438" class="des">Mantención Minecraft y web</text>
+    <rect x="364" y="480" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="364" y="480" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:1.45s"/>
+  </g>
+  <g class="card" style="animation-delay:1.20s, 2.20s">
+    <rect x="670" y="362" width="310" height="156" rx="16" fill="url(#tarjeta)"/>
+    <rect x="670" y="362" width="310" height="156" rx="16" fill="none" stroke="url(#borde)" stroke-width="2" class="brillo" style="animation-delay:4.8s"/>
+    <circle cx="722" cy="418" r="30" fill="#2a0f4a"/>
+    <circle cx="722" cy="418" r="34" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 8" class="giro"/>
+    <text x="722" y="425" class="ico" text-anchor="middle">{ }</text>
+    <text x="770" y="414" class="tit">Hosting y despliegue</text>
+    <text x="770" y="438" class="des">cPanel, Docker, publicación</text>
+    <rect x="694" y="480" width="262" height="4" rx="2" fill="#2a0f4a"/>
+    <rect x="694" y="480" width="262" height="4" rx="2" fill="url(#borde)" class="barra" style="animation-delay:1.60s"/>
+  </g>
+</svg>

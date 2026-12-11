@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="362" viewBox="0 0 1000 362">
+  <defs>
+    <linearGradient id="borde" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+    
+<clipPath id="c0"><rect x="40" y="70" width="0" height="30"><animate attributeName="width" from="0" to="91" begin="0.40s" dur="0.50s" fill="freeze"/></rect></clipPath>    <clipPath id="c1"><rect x="40" y="100" width="0" height="30"><animate attributeName="width" from="0" to="581" begin="1.25s" dur="0.60s" fill="freeze"/></rect></clipPath>    <clipPath id="c2"><rect x="40" y="130" width="0" height="30"><animate attributeName="width" from="0" to="367" begin="2.00s" dur="0.60s" fill="freeze"/></rect></clipPath>    <clipPath id="c3"><rect x="40" y="160" width="0" height="30"><animate attributeName="width" from="0" to="254" begin="2.75s" dur="0.77s" fill="freeze"/></rect></clipPath>    <clipPath id="c4"><rect x="40" y="190" width="0" height="30"><animate attributeName="width" from="0" to="622" begin="3.87s" dur="0.60s" fill="freeze"/></rect></clipPath>    <clipPath id="c5"><rect x="40" y="220" width="0" height="30"><animate attributeName="width" from="0" to="571" begin="4.62s" dur="0.60s" fill="freeze"/></rect></clipPath>    <clipPath id="c6"><rect x="40" y="250" width="0" height="30"><animate attributeName="width" from="0" to="316" begin="5.37s" dur="0.98s" fill="freeze"/></rect></clipPath>    <clipPath id="c7"><rect x="40" y="280" width="0" height="30"><animate attributeName="width" from="0" to="673" begin="6.70s" dur="0.60s" fill="freeze"/></rect></clipPath>
+    <style>
+      text { font-family: Consolas, 'Cascadia Code', 'Courier New', monospace; font-size: 17px; }
+      .cur { animation: parpadea 1s steps(1) infinite; }
+      @keyframes parpadea { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="6" y="6" width="988" height="350" rx="16" fill="#0d0418" stroke="url(#borde)" stroke-width="2"/>
+  <rect x="6" y="6" width="988" height="40" rx="16" fill="#1e0b36"/>
+  <rect x="6" y="30" width="988" height="16" fill="#1e0b36"/>
+  <circle cx="34" cy="26" r="7" fill="#ec4899"/><circle cx="58" cy="26" r="7" fill="#c084fc"/><circle cx="82" cy="26" r="7" fill="#7c3aed"/>
+  <text x="500" y="31" text-anchor="middle" fill="#d8b4fe" font-size="14">lisa@desarrollo: ~/soluciones</text>
+  
+<g clip-path="url(#c0)"><text x="48" y="92" fill="#c084fc">$ </text><text x="70" y="92" fill="#f0abfc">whoami</text></g>  <g clip-path="url(#c1)"><text x="48" y="122" fill="#a78bfa">> </text><text x="70" y="122" fill="#e9d5ff">Lisa Ramírez · Ingeniera en Programación Computacional</text></g>  <g clip-path="url(#c2)"><text x="48" y="152" fill="#a78bfa">> </text><text x="70" y="152" fill="#e9d5ff">Mención en Desarrollo de Sistemas</text></g>  <g clip-path="url(#c3)"><text x="48" y="182" fill="#c084fc">$ </text><text x="70" y="182" fill="#f0abfc">cat especialidades.txt</text></g>  <g clip-path="url(#c4)"><text x="48" y="212" fill="#a78bfa">> </text><text x="70" y="212" fill="#e9d5ff">Sistemas a medida · Automatización · IA · Telemetría · Web</text></g>  <g clip-path="url(#c5)"><text x="48" y="242" fill="#a78bfa">> </text><text x="70" y="242" fill="#e9d5ff">Plugins, mods y mantención de servidores de Minecraft</text></g>  <g clip-path="url(#c6)"><text x="48" y="272" fill="#c084fc">$ </text><text x="70" y="272" fill="#f0abfc">./soluciones --para empresas</text></g>  <g clip-path="url(#c7)"><text x="48" y="302" fill="#a78bfa">> </text><text x="70" y="302" fill="#86efac">✔ Pymes   ✔ Medianas   ✔ Gran escala   → lista para tu proyecto</text></g>
+  <rect class="cur" x="48" y="316" width="11" height="20" fill="#f0abfc" opacity="0"><set attributeName="opacity" to="1" begin="7.45s"/></rect>
+</svg>
