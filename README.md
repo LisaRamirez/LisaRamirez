@@ -123,6 +123,7 @@ Algunos ejemplos del trabajo de este año:
 > [!TIP]
 > **🚀 Próximamente — AcuarIA 2027.** La nueva versión de AcuarIA se lanza el próximo año como plataforma propia. Hoy funciona
 > como extensión de **Medidor Inteligente** en [acuaria.medidorinteligente.cl](https://acuaria.medidorinteligente.cl).
+> 👀 **Vista previa del diseño:** [acuaria.netlify.app](https://acuaria.netlify.app/)
 
 <p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
 
@@ -130,7 +131,7 @@ Algunos ejemplos del trabajo de este año:
 
 | Proyecto | Qué hace | Enlace |
 | --- | --- | --- |
-| **AcuarIA** | Plataforma de telemetría y análisis con IA para sistemas de agua potable rural: lecturas de medidores, consultas asistidas por inteligencia artificial, informes y panel de seguimiento. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://acuaria.medidorinteligente.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
+| **AcuarIA** | Plataforma de telemetría y análisis con IA para sistemas de agua potable rural: lecturas de medidores, consultas asistidas por inteligencia artificial, informes y panel de seguimiento. Desarrollada en Django. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://acuaria.medidorinteligente.cl) [![Diseño 2027](https://img.shields.io/badge/Dise%C3%B1o_2027-22d3ee?style=flat-square&logo=netlify&logoColor=white)](https://acuaria.netlify.app/) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Gestión APR** | Sistema de administración centralizada: clientes, lecturas, boletas y cobranza, con emisión de documentos tributarios electrónicos. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://gestionapr.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Punto Blue** | Portal de pago en línea de cuentas de agua potable: el socio busca su deuda con su RUN, elige qué pagar y paga con WebPay. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://puntoblue.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
 | **Mimura** | Plataforma para descubrir, comprar y reservar en comercios y servicios locales: los negocios aparecen en el mapa, venden en línea, gestionan reservas y pagos, y ven sus estadísticas, con planes mensuales. | [![Sitio](https://img.shields.io/badge/Ver_sitio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://mimura.cl) ![Privado](https://img.shields.io/badge/c%C3%B3digo-privado-22d3ee?style=flat-square&logo=github&logoColor=white) |
