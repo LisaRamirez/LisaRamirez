@@ -205,6 +205,17 @@ Algunos ejemplos del trabajo de este año:
 
 Código **documentado, probado y fácil de instalar**, con un plan claro para cuando algo falla.
 
+<p align="center"><img src="assets/divisor.svg" width="100%" alt=""></p>
+
+## 📬 Contacto
+
+¿Tienes un proyecto en mente? Escríbeme por LinkedIn o por correo:
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:a855f7,100:22d3ee&height=120&section=footer&text=Hablemos%20de%20tu%20proyecto&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" alt="Hablemos de tu proyecto" />
+  <a href="https://www.linkedin.com/in/lisa-freelancer/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-7c3aed?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn"></a>
+  <a href="mailto:lisaisabelC19@gmail.com"><img src="https://img.shields.io/badge/Correo-lisaisabelC19%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo lisaisabelC19@gmail.com"></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a855f7,100:7c3aed&height=110&section=footer&animation=twinkling" alt="" />
 </p>
